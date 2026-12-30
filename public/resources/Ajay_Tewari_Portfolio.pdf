@@ -41,7 +41,7 @@ endobj
 endobj
 5 0 obj
 <<
-/Length 10277
+/Length 10292
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -176,7 +176,7 @@ q
 1 0 0 1 45.6 499.4 cm
 q
 0 0 0 rg
-BT 1 0 0 1 14 13.8 Tm /F2 10 Tf 11.9 TL -8 0 Td ( Built PR Sentry, a multi-model AI code reviewer deployed as a reusable GitHub Action, adopted by Xero repositories as a) Tj T* 8 0 Td (change-management control for pull requests.) Tj T* ET
+BT 1 0 0 1 14 13.8 Tm /F2 10 Tf 11.9 TL -8 0 Td ( Built PR Sentry, a multi-model agentic AI code review bot deployed as a reusable GitHub Action, adopted by 460+ Xero) Tj T* 8 0 Td (repositories as a change-management control for pull requests.) Tj T* ET
 Q
 Q
 q
@@ -1180,19 +1180,19 @@ xref
 0000000237 00000 n 
 0000000303 00000 n 
 0000000532 00000 n 
-0000010862 00000 n 
-0000010924 00000 n 
-0000011031 00000 n 
-0000011140 00000 n 
-0000011248 00000 n 
-0000011359 00000 n 
-0000011550 00000 n 
-0000014753 00000 n 
-0000014775 00000 n 
-0000014966 00000 n 
-0000015159 00000 n 
-0000015358 00000 n 
-0000015559 00000 n 
+0000010877 00000 n 
+0000010939 00000 n 
+0000011046 00000 n 
+0000011155 00000 n 
+0000011263 00000 n 
+0000011374 00000 n 
+0000011565 00000 n 
+0000014768 00000 n 
+0000014790 00000 n 
+0000014981 00000 n 
+0000015174 00000 n 
+0000015373 00000 n 
+0000015574 00000 n 
 trailer
 <<
 /Size 19
@@ -1200,5 +1200,5 @@ trailer
 /Info 1 0 R
 >>
 startxref
-26299
+26314
 %%EOF
