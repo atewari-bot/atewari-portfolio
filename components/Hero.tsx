@@ -65,7 +65,7 @@ export default function Hero() {
             </p>
             <p className="text-sm text-muted leading-relaxed max-w-[560px]">
               Designing and building cloud-native microservices, distributed systems, and AI pipelines on AWS.
-              Delivering agentic and conversational AI platforms built for production scale.
+              Delivering agentic and conversational AI platforms and services built for production scale.
             </p>
           </div>
 
