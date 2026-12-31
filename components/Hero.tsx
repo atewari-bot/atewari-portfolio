@@ -64,8 +64,8 @@ export default function Hero() {
               Technical Lead · AI &amp; Distributed Systems
             </p>
             <p className="text-sm text-muted leading-relaxed max-w-[560px]">
-              Designing cloud-native microservices, large-scale distributed systems, and AI pipelines on AWS &amp; GCP.
-              Expertise in agentic AI, semantic search, and conversational AI.
+              Designing and building cloud-native microservices, distributed systems, and AI pipelines on AWS.
+              Delivering agentic and conversational AI platforms built for production scale.
             </p>
           </div>
 
