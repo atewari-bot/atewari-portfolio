@@ -41,7 +41,7 @@ endobj
 endobj
 5 0 obj
 <<
-/Length 10327
+/Length 10318
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -83,7 +83,7 @@ q
 1 0 0 1 45.6 645.3 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 37.6 Tm /F2 10 Tf 11.9 TL (Staff software engineer with 19 years of experience designing and developing cloud-native microservices, distributed systems,) Tj T* (and AI pipelines. Builder of production-scale agentic and conversational AI platforms and services. Sets technical direction) Tj T* (across teams, taking platforms from 0 to 1 and scaling them to tens of millions of events per day. Raises engineering quality) Tj T* (across the organization through shared testing frameworks, deployment safeguards, and AI-driven code review.) Tj T* ET
+BT 1 0 0 1 0 37.6 Tm /F2 10 Tf 11.9 TL (Staff engineer with 19 years of experience designing and developing cloud-native microservices, distributed systems,) Tj T* (and AI pipelines. Builder of production-scale agentic and conversational AI platforms and services. Sets technical direction) Tj T* (across teams, taking platforms from 0 to 1 and scaling them to tens of millions of events per day. Raises engineering quality) Tj T* (across the organization through shared testing frameworks, deployment safeguards, and AI-driven code review.) Tj T* ET
 Q
 Q
 q
@@ -1180,19 +1180,19 @@ xref
 0000000237 00000 n 
 0000000303 00000 n 
 0000000532 00000 n 
-0000010912 00000 n 
-0000010974 00000 n 
-0000011081 00000 n 
-0000011190 00000 n 
-0000011298 00000 n 
-0000011409 00000 n 
-0000011600 00000 n 
-0000014803 00000 n 
-0000014825 00000 n 
-0000015016 00000 n 
-0000015209 00000 n 
-0000015408 00000 n 
-0000015609 00000 n 
+0000010903 00000 n 
+0000010965 00000 n 
+0000011072 00000 n 
+0000011181 00000 n 
+0000011289 00000 n 
+0000011400 00000 n 
+0000011591 00000 n 
+0000014794 00000 n 
+0000014816 00000 n 
+0000015007 00000 n 
+0000015200 00000 n 
+0000015399 00000 n 
+0000015600 00000 n 
 trailer
 <<
 /Size 19
@@ -1200,5 +1200,5 @@ trailer
 /Info 1 0 R
 >>
 startxref
-26349
+26340
 %%EOF
